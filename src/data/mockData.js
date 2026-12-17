@@ -1,0 +1,247 @@
+export const LANGUAGES = [
+  { code: 'pt-BR', label: 'Português (BR)', flag: '🇧🇷', dir: 'ltr' },
+  { code: 'en', label: 'English', flag: '🇺🇸', dir: 'ltr' },
+  { code: 'es', label: 'Español', flag: '🇪🇸', dir: 'ltr' },
+  { code: 'zh', label: '中文 (简体)', flag: '🇨🇳', dir: 'ltr' },
+  { code: 'hi', label: 'हिन्दी', flag: '🇮🇳', dir: 'ltr' },
+  { code: 'ar', label: 'العربية', flag: '🇸🇦', dir: 'rtl' },
+  { code: 'fr', label: 'Français', flag: '🇫🇷', dir: 'ltr' },
+  { code: 'de', label: 'Deutsch', flag: '🇩🇪', dir: 'ltr' },
+  { code: 'ja', label: '日本語', flag: '🇯🇵', dir: 'ltr' },
+  { code: 'ko', label: '한국어', flag: '🇰🇷', dir: 'ltr' }
+];
+
+export const TRANSLATIONS = {
+  'pt-BR': {
+    beta: 'Acesso Antecipado 2026',
+    navHow: 'Arquitetura',
+    navMonetization: 'Monetização',
+    navLiveApp: 'Explorar Plataforma',
+    navCta: 'Reservar @arroba',
+    badge: 'Plataforma Unificada • Vídeo Curto, Longo & Comunidade',
+    heroTitle1: 'A agilidade do feed.',
+    heroTitle2: 'A profundidade do cinema.',
+    heroSub:
+      'O Voxa elimina a fragmentação de audiência. Publique fotos, Status laterais e Reels que convertem com um toque em vídeos 4K completos, clube de assinantes e loja integrada.',
+    ctaPrimary: 'Solicitar Convite Fundador',
+    ctaOpenApp: 'Entrar na Plataforma',
+    creatorsJoined: '1.420+ criadores e estúdios na rede Voxa',
+    demoCinemaActive: 'PLAYER 4K HDR • MODO ESTÚDIO',
+    demoFeedActive: 'FEED HÍBRIDO • DESCOBERTA',
+    demoClipTag: 'CORTE • 00:45',
+    demoClipTitle: 'O microfone de R$ 200 que superou o equipamento de estúdio no teste cego',
+    demoWatchFull: 'Assistir completo (14:20)',
+    demoHint: 'Alterne entre o corte curto e o player 4K completo sem perder o ponto de reprodução.',
+    demoResumed: 'Sincronizado em 04:18',
+    demoStat1Label: 'Capítulos',
+    demoStat1Val: '5 seções',
+    demoStat2Label: 'Catálogo',
+    demoStat2Val: '3 itens',
+    demoStat3Label: 'Retenção Média',
+    demoStat3Val: '78,4%',
+    pillarsTitle: 'Projetado para criadores que levam o ofício a sério.',
+    pillarsSub: 'Uma infraestrutura única que respeita o tempo da audiência e maximiza o valor de cada produção.',
+    p1Title: 'Transição Nativa Corte → Completo',
+    p1Desc: 'Cada corte curto publicado no feed ou Reels carrega o marcador exato do vídeo longo, abrindo o player 4K sem links externos.',
+    p2Title: 'Status Lateral & Direct Contextual',
+    p2Desc: 'Atualizações em tempo real organizadas em uma barra lateral dedicada, preservando a limpeza visual do feed principal.',
+    p3Title: 'Economia Tripla & Repasse Pix',
+    p3Desc: 'Combine receita de mídia (AdSense), recorrência no Clube de Membros (90% direto via Pix) e vitrine de produtos.',
+    calcBadge: 'Projeção Financeira',
+    calcTitle: 'Simulador de Receita Unificada',
+    calcViewsLabel: 'Alcance mensal consolidado (Vídeos + Reels)',
+    calcMembersLabel: 'Membros recorrentes no Clube (R$ 19,90/mês)',
+    calcEstTitle: 'Faturamento Mensal Projetado',
+    calcPerMonth: '/mês',
+    calcRow1: 'Receita de Mídia & Views',
+    calcRow2: 'Clube de Membros (90% líquido)',
+    calcRow3: 'Vitrine & Afiliados',
+    currency: 'R$',
+    viewRate: 14,
+    memberPrice: 19.9,
+    shopRate: 8.5,
+    waitBadge: 'Programa Fundadores • Lote 01',
+    waitTitle: 'Garanta a propriedade do seu @usuário',
+    waitSub: 'Criadores selecionados no Lote 01 operam com 0% de taxa administrativa no Clube e na Loja durante os primeiros 6 meses.',
+    roleCreator: 'Criador / Estúdio',
+    roleViewer: 'Espectador / Membro',
+    emailLabel: 'E-mail profissional ou pessoal',
+    emailPlaceholder: 'nome@dominio.com',
+    handleLabel: '@usuário desejado',
+    handlePlaceholder: '@seuperfil',
+    submitBtn: 'Confirmar Reserva Prioritária',
+    submittingBtn: 'Gravando no banco de dados...',
+    successTitle: 'Reserva confirmada com sucesso',
+    successDesc: 'Seu registro foi salvo oficialmente no banco de dados do Voxa.',
+    copyBtn: 'Compartilhar convite',
+    copiedBtn: 'Link copiado',
+    anotherBtn: 'Novo registro',
+    errorMsg: 'Falha ao registrar. Verifique se este e-mail já não está cadastrado.',
+    terms: 'Termos de Serviço',
+    privacy: 'Privacidade & LGPD',
+    footer: '© 2026 Voxa Social Inc. Todos os direitos reservados.'
+  },
+  en: {
+    beta: 'Early Access 2026',
+    navHow: 'Architecture',
+    navMonetization: 'Monetization',
+    navLiveApp: 'Explore Platform',
+    navCta: 'Reserve @handle',
+    badge: 'Unified Platform • Short-Form, Cinema 4K & Community',
+    heroTitle1: 'The speed of a feed.',
+    heroTitle2: 'The depth of cinema.',
+    heroSub:
+      'Voxa eliminates audience fragmentation. Publish photos, side-docked Status, and Reels that transition seamlessly into full 4K videos, paid memberships, and built-in commerce.',
+    ctaPrimary: 'Request Founder Invite',
+    ctaOpenApp: 'Launch Platform',
+    creatorsJoined: '1,420+ creators and studios on Voxa',
+    demoCinemaActive: '4K HDR PLAYER • STUDIO MODE',
+    demoFeedActive: 'HYBRID FEED • DISCOVERY',
+    demoClipTag: 'CLIP • 00:45',
+    demoClipTitle: 'The $40 microphone that outperformed a studio setup in a blind test',
+    demoWatchFull: 'Watch full video (14:20)',
+    demoHint: 'Switch between the short clip and the full 4K player without losing playback timestamp.',
+    demoResumed: 'Synced at 04:18',
+    demoStat1Label: 'Chapters',
+    demoStat1Val: '5 sections',
+    demoStat2Label: 'Catalog',
+    demoStat2Val: '3 items',
+    demoStat3Label: 'Avg. Retention',
+    demoStat3Val: '78.4%',
+    pillarsTitle: 'Engineered for creators who take their craft seriously.',
+    pillarsSub: 'A single infrastructure that respects audience attention and maximizes the value of every production.',
+    p1Title: 'Native Clip → Full Video Funnel',
+    p1Desc: 'Every short clip carries the exact timestamp of the long-form video, expanding into 4K playback without external links.',
+    p2Title: 'Side Status Dock & Contextual Direct',
+    p2Desc: 'Real-time updates organized in a dedicated sidebar, keeping the primary feed clean and focused.',
+    p3Title: 'Transparent Triple Economy',
+    p3Desc: 'Combine ad revenue, recurring Club memberships (90% creator share), and integrated product showcases.',
+    calcBadge: 'Financial Projection',
+    calcTitle: 'Unified Revenue Simulator',
+    calcViewsLabel: 'Consolidated monthly reach (Videos + Reels)',
+    calcMembersLabel: 'Recurring Club members ($5/mo)',
+    calcEstTitle: 'Projected Monthly Revenue',
+    calcPerMonth: '/mo',
+    calcRow1: 'Media & Ad Revenue',
+    calcRow2: 'Member Club (90% net)',
+    calcRow3: 'Storefront & Affiliates',
+    currency: '$',
+    viewRate: 4.5,
+    memberPrice: 5,
+    shopRate: 2.8,
+    waitBadge: 'Founders Program • Batch 01',
+    waitTitle: 'Claim ownership of your @handle',
+    waitSub: 'Selected Batch 01 creators operate with 0% platform fees on Club memberships and Storefront sales for the first 6 months.',
+    roleCreator: 'Creator / Studio',
+    roleViewer: 'Viewer / Member',
+    emailLabel: 'Work or personal email',
+    emailPlaceholder: 'name@domain.com',
+    handleLabel: 'Desired @handle',
+    handlePlaceholder: '@yourhandle',
+    submitBtn: 'Confirm Priority Reservation',
+    submittingBtn: 'Saving to database...',
+    successTitle: 'Reservation confirmed',
+    successDesc: 'Your request has been saved to the Voxa database.',
+    copyBtn: 'Share invite link',
+    copiedBtn: 'Link copied',
+    anotherBtn: 'New registration',
+    errorMsg: 'Registration failed. This email may already be registered.',
+    terms: 'Terms of Service',
+    privacy: 'Privacy Policy',
+    footer: '© 2026 Voxa Social Inc. All rights reserved.'
+  }
+};
+
+export const DEMO_VIDEO_URL =
+  'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4';
+
+export function extractYouTubeId(url) {
+  if (!url) return null;
+  const regExp =
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|v\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
+  const match = url.trim().match(regExp);
+  return match ? match[1] : null;
+}
+
+export const FALLBACK_STORIES = [
+  {
+    id: 's1',
+    user: 'lucasrocha.tech',
+    name: 'Lucas Rocha',
+    verified: true,
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80',
+    time: '12 min',
+    isLive: true,
+    caption: 'Calibrando os pré-amplificadores antes da estreia do comparativo em 4K HDR.'
+  },
+  {
+    id: 's2',
+    user: 'camila.films',
+    name: 'Camila Martins',
+    verified: true,
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+    image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80',
+    time: '1 h',
+    isLive: false,
+    caption: 'Color grading finalizado em DaVinci Resolve — episódio completo hoje às 20h.'
+  }
+];
+
+export const FALLBACK_REELS = [
+  {
+    id: 'r1',
+    creatorId: null,
+    user: '@lucasrocha.tech',
+    displayName: 'Lucas Rocha',
+    verified: true,
+    category: 'Engenharia de Áudio',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+    image: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=80',
+    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+    youtubeId: null,
+    title: 'O microfone de R$ 200 que superou o modelo de estúdio de R$ 2.500 no teste cego de espectro.',
+    audio: 'Áudio Master 24-bit • lucasrocha.tech',
+    likes: 24800,
+    comments: '642',
+    fullVideoTitle: 'Análise Técnica: Microfones Condensadores de Entrada vs Referência de Estúdio (4K HDR)',
+    fullDuration: '14:20',
+    timestamp: '04:18',
+    chapters: [
+      { time: '00:00', label: 'Metodologia do teste cego' },
+      { time: '04:18', label: 'Comparativo de ruído de fundo (Piso -68dB)' },
+      { time: '09:45', label: 'Resposta de frequência vocal' }
+    ],
+    products: [
+      { id: 'p1', title: 'Microfone Condensador X200', price: 199.90, tag: 'Testado no vídeo' },
+      { id: 'p2', title: 'Preset Pack Vocal Master 24-bit', price: 49.90, tag: 'Digital' }
+    ]
+  },
+  {
+    id: 'r2',
+    creatorId: null,
+    user: '@camila.films',
+    displayName: 'Camila Martins',
+    verified: true,
+    category: 'Direção de Fotografia',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+    image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80',
+    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+    youtubeId: null,
+    title: 'Como construir contraste cinematográfico em cenas noturnas usando apenas uma fonte LED portátil.',
+    audio: 'Tokyo Night Score • Voxa Studio',
+    likes: 51200,
+    comments: '1.120',
+    fullVideoTitle: 'Masterclass de Iluminação Cinematográfica com Equipamento Compacto (4K)',
+    fullDuration: '22:05',
+    timestamp: '08:42',
+    chapters: [
+      { time: '00:00', label: 'Leitura de luz ambiente' },
+      { time: '08:42', label: 'Posicionamento Key Light 45°' },
+      { time: '16:10', label: 'Finalização e LUTs' }
+    ],
+    products: [
+      { id: 'p3', title: 'Coleção LUTs Cinema Night 2026', price: 89.00, tag: 'Clube 20% OFF' }
+    ]
+  }
+];
