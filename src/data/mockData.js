@@ -22,7 +22,7 @@ export const TRANSLATIONS = {
     heroTitle1: 'A agilidade do feed.',
     heroTitle2: 'A profundidade do cinema.',
     heroSub:
-      'O Voxa elimina a fragmentação de audiência. Publique fotos, Status laterais e Reels que convertem com um toque em vídeos 4K completos, clube de assinantes e loja integrada.',
+      'O  elimina a fragmentação de audiência. Publique fotos, Status laterais e Reels que convertem com um toque em vídeos 4K completos, clube de assinantes e loja integrada.',
     ctaPrimary: 'Solicitar Convite Fundador',
     ctaOpenApp: 'Entrar na Plataforma',
     creatorsJoined: '1.420+ criadores e estúdios na rede Voxa',
@@ -72,14 +72,14 @@ export const TRANSLATIONS = {
     submitBtn: 'Confirmar Reserva Prioritária',
     submittingBtn: 'Gravando no banco de dados...',
     successTitle: 'Reserva confirmada com sucesso',
-    successDesc: 'Seu registro foi salvo oficialmente no banco de dados do Voxa.',
+    successDesc: 'Seu registro foi salvo oficialmente no banco de dados do Manu.',
     copyBtn: 'Compartilhar convite',
     copiedBtn: 'Link copiado',
     anotherBtn: 'Novo registro',
     errorMsg: 'Falha ao registrar. Verifique se este e-mail já não está cadastrado.',
     terms: 'Termos de Serviço',
     privacy: 'Privacidade & LGPD',
-    footer: '© 2026 Voxa Social Inc. Todos os direitos reservados.'
+    footer: '© 2026 Manu Social Inc. Todos os direitos reservados.'
   },
   en: {
     beta: 'Early Access 2026',
@@ -91,7 +91,7 @@ export const TRANSLATIONS = {
     heroTitle1: 'The speed of a feed.',
     heroTitle2: 'The depth of cinema.',
     heroSub:
-      'Voxa eliminates audience fragmentation. Publish photos, side-docked Status, and Reels that transition seamlessly into full 4K videos, paid memberships, and built-in commerce.',
+      'Manu eliminates audience fragmentation. Publish photos, side-docked Status, and Reels that transition seamlessly into full 4K videos, paid memberships, and built-in commerce.',
     ctaPrimary: 'Request Founder Invite',
     ctaOpenApp: 'Launch Platform',
     creatorsJoined: '1,420+ creators and studios on Voxa',
@@ -148,7 +148,7 @@ export const TRANSLATIONS = {
     errorMsg: 'Registration failed. This email may already be registered.',
     terms: 'Terms of Service',
     privacy: 'Privacy Policy',
-    footer: '© 2026 Voxa Social Inc. All rights reserved.'
+    footer: '© 2026 Manu Social Inc. All rights reserved.'
   }
 };
 
