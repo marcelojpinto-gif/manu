@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function VoxaLogo({ dark = false }) {
+export default function ManuLogo({ dark = false }) {
   const mainColor = dark ? '#FFFFFF' : '#090D16';
 
   return (
