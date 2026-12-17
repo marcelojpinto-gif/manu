@@ -10,7 +10,7 @@ export default function PixCheckoutModal({ item, onClose, onConfirm }) {
 
   const pixPayload = `00020126580014BR.GOV.BCB.PIX0136manu-split-${item.id}-20265204000053039865405${item.price.toFixed(
     2
-  )}5802BR5915VOXA SOCIAL INC6009SAO PAULO62070503***6304E2CA`;
+  )}5802BR5915MANU SOCIAL INC6009SAO PAULO62070503***6304E2CA`;
 
   const handleCopyPix = () => {
     navigator.clipboard.writeText(pixPayload);
