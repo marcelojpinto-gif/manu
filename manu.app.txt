@@ -1,0 +1,17 @@
+voxa-app/
+├── package.json
+├── index.html
+├── tailwind.config.js
+├── postcss.config.js
+└── src/
+    ├── main.jsx
+    ├── index.css
+    ├── supabaseClient.js
+    ├── data/
+    │   └── mockData.js
+    ├── components/
+    │   ├── VoxaLogo.jsx
+    │   ├── AuthModal.jsx
+    │   ├── PixCheckoutModal.jsx
+    │   └── PlatformApp.jsx
+    └── App.jsx
