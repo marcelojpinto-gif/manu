@@ -17,7 +17,7 @@ import {
   Music2
 } from 'lucide-react';
 import { FALLBACK_REELS, FALLBACK_STORIES } from '../data/mockData';
-import VoxaLogo from './VoxaLogo';
+import ManuLogo from './ManuLogo';
 
 export default function PlatformApp({
   onBackToLanding,
@@ -49,7 +49,7 @@ export default function PlatformApp({
             <span>Landing</span>
           </button>
           <div className="h-4 w-px bg-slate-800" />
-          <VoxaLogo dark />
+          <VoxaLogo dark/>
         </div>
 
         <div className="flex items-center gap-2 p-1 rounded-xl bg-slate-900 border border-slate-800">
