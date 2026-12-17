@@ -8,7 +8,7 @@ export default function PixCheckoutModal({ item, onClose, onConfirm }) {
 
   if (!item) return null;
 
-  const pixPayload = `00020126580014BR.GOV.BCB.PIX0136voxa-split-${item.id}-20265204000053039865405${item.price.toFixed(
+  const pixPayload = `00020126580014BR.GOV.BCB.PIX0136manu-split-${item.id}-20265204000053039865405${item.price.toFixed(
     2
   )}5802BR5915VOXA SOCIAL INC6009SAO PAULO62070503***6304E2CA`;
 
@@ -66,7 +66,7 @@ export default function PixCheckoutModal({ item, onClose, onConfirm }) {
             <>
               <div className="flex items-center justify-between p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                 <div>
-                  <p className="text-[11px] text-slate-400">{item.creator || '@criador.voxa'}</p>
+                  <p className="text-[11px] text-slate-400">{item.creator || '@criador.manu'}</p>
                   <p className="text-sm font-bold text-white">{item.title}</p>
                 </div>
                 <div className="text-right">
